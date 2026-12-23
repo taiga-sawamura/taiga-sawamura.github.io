@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://acheul.com/sitemap.xml
+Sitemap: https://taiga-sawamura.github.io/sitemap.xml
